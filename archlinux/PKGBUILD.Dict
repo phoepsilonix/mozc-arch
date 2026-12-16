@@ -9,8 +9,8 @@
 
 ## Mozc compile option
 _bldtype=Release
-_mozc_commit=463e79de1c9d1d5e799fb3648109b8f39d3a69ab
-_bcr_commit=4c2da9a4fd5c483aab60fb34f669050ce4ab5858
+_mozc_commit=f2f04448089f72dd351a667ca2da62aee9363402
+_bcr_commit=4547ea74148dc3dae746eb2ce737e78a4c3d0677
 _dict_to_mozc_commit=cad5cefbb541f4184547241fd35905eb8ba8a81c
 _dict_to_mozc=v0.6.30
 
@@ -21,7 +21,7 @@ _sudachidict_date=20261015
 pkgbase=mozc-with-jp-dict
 pkgname=("ibus-$pkgbase" "fcitx5-$pkgbase" "emacs-$pkgbase")
 pkgver=3.35.6354.2
-pkgrel=22
+pkgrel=23
 arch=('x86_64')
 url="https://github.com/fcitx/mozc"
 license=('Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND LGPL-3.0-only AND MIT AND NAIST-2003')
@@ -59,8 +59,8 @@ source=("git+$url.git#commit=${_mozc_commit}"
         fcitx5-mozc-conf.patch
 )
 
-sha512sums=('bf57d3c1bb710833f01ab175f108114282c599161ada91ee6085bf9e9200518bfdf165c1b26a9447c3718cb3d6ee5026b11827ac27e7a957441298470279268d'
-            '7e1cd7ec8a69cd3a8bb49961cce76a22b4294e7b0339f63c3fa85ed5480fa7b7f0fc645a44b297472189ede29cf4261b13e391a410507a79f1a748b996e9406f'
+sha512sums=('f65806b5976fa5173321f7b104b0dde362de7690a8175a3c43a279681e44157716416f8ca3c98372c5b92bd1aff0d2bff01bf73c8fa7a2a48c155c2a225867b8'
+            '3cb2008533f708c943c173fc2a3982c385cb0712bd371a49ba280bc91ef985b300445d44b2f791f865575c560b7c6591bf6f9fe80f6b452b4d2669745ba463b8'
             'e913bb48b6358eea4ca67397de03d48b8db073a634d078df48a0c13be31a0d52fa73c8390712bf2af28f5c2af4a540282d817658356e5fa996e592044574c3b3'
             'd69203b3c1b866b7b3c0c4102b69a24ca51ef37f8ddde25f89b6c6d22b05eab7ee2fc5a4fb61b71d3d4b4287a6164f16fdc803935c3ceff2b7d902137a79e8ed'
             'bf5765a8bf95f153a83d9e6409544592622d65e66a67238140cf041af9c071831a99dad97d0293030a0e01c5c892d0efea377565f158c77ebf99d9e268caab53'
