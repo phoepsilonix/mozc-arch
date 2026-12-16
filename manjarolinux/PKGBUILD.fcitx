@@ -9,14 +9,14 @@
 
 ## Mozc compile option
 _bldtype=Release
-_mozc_commit=f2f04448089f72dd351a667ca2da62aee9363402
-_bcr_commit=4547ea74148dc3dae746eb2ce737e78a4c3d0677
+_mozc_commit=abc9f8b621edb3dbc8f5038d3533088fc0a1fcab
+_bcr_commit=e6d57f7ba17982536cd27863aa974afdfaecd1c6
 _branch=fcitx
 
 pkgbase=mozc
 pkgname=("fcitx-$pkgbase")
 pkgver=3.35.6354.2
-pkgrel=23
+pkgrel=24
 arch=('x86_64')
 url="https://github.com/fcitx/mozc"
 license=('Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND LGPL-3.0-only AND MIT AND NAIST-2003')
@@ -25,8 +25,8 @@ options=(!lto)
 source=(git+https://github.com/fcitx/mozc.git#commit="${_mozc_commit}"
         "bcr::git+https://github.com/bazelbuild/bazel-central-registry.git#commit=${_bcr_commit}")
 
-sha512sums=('f65806b5976fa5173321f7b104b0dde362de7690a8175a3c43a279681e44157716416f8ca3c98372c5b92bd1aff0d2bff01bf73c8fa7a2a48c155c2a225867b8'
-            '3cb2008533f708c943c173fc2a3982c385cb0712bd371a49ba280bc91ef985b300445d44b2f791f865575c560b7c6591bf6f9fe80f6b452b4d2669745ba463b8')
+sha512sums=('54886927a62ab1c967db851a6165583995891c5612713a8f3ce197b7429ad922817e0539de19633ef76c6f7b7ea43cb25d203586af31b5ecee58658b58484f07'
+            'ec45e9040a34a948f0beb829cc920f39af575f0a234373522863e9649ee48c6f4f13912c82bbc0f7d5726931e6abeed9b58e07eee9fea83cd75a4571d3a5c7c1')
 
 pkgver() {
   cd "${srcdir}/mozc/src" || exit
