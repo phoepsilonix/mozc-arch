@@ -9,14 +9,14 @@
 
 ## Mozc compile option
 _bldtype=Release
-_mozc_commit=abc9f8b621edb3dbc8f5038d3533088fc0a1fcab
-_bcr_commit=e6d57f7ba17982536cd27863aa974afdfaecd1c6
+_mozc_commit=3cf598cad2d689083a06c826db00213fa2378c60
+_bcr_commit=59415618a7c4683282e2ec10527a59214d07bcef
 _branch=fcitx
 
 pkgbase=mozc
 pkgname=("ibus-$pkgbase" "fcitx5-$pkgbase" "emacs-$pkgbase")
 pkgver=3.35.6354.2
-pkgrel=24
+pkgrel=25
 arch=('x86_64')
 url="https://github.com/fcitx/mozc"
 license=('Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND LGPL-3.0-only AND MIT AND NAIST-2003')
@@ -42,8 +42,8 @@ source=("git+$url.git#commit=${_mozc_commit}"
         fcitx5-mozc-conf.patch
 )
 
-sha512sums=('54886927a62ab1c967db851a6165583995891c5612713a8f3ce197b7429ad922817e0539de19633ef76c6f7b7ea43cb25d203586af31b5ecee58658b58484f07'
-            'ec45e9040a34a948f0beb829cc920f39af575f0a234373522863e9649ee48c6f4f13912c82bbc0f7d5726931e6abeed9b58e07eee9fea83cd75a4571d3a5c7c1'
+sha512sums=('9a7830f34d4b8225e822b88a311d33685b5429f96135c0d794a001bce26c2f51291c4c4fe43a11f48d2f00d3298e3aab38e4cc2b6c0100031e37f2a8c8f32f3f'
+            'd08644306a0172e8699e84652f8548830cdb00bd5d568ee65ef342d1d94a3331a7c06687b2ccda5067a10902cd30a708f82b6bba26a714441db8d62b6cf56c4b'
             'd964584b7b2ffaa031d527bf4e8c53e2aadffc87c073b5d87841172ad8fc0ea7b341161bac84b3c0df2ab7df8dff4655087a45debb2ec3839f2743e253f115e3')
 
 pkgver() {
